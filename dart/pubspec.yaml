@@ -1,6 +1,6 @@
 name: apiverve_mutualfundholdings
 description: "Mutual Fund Holdings returns the portfolio a mutual fund reported to the SEC on Form N-PORT: net assets, every position with its value, weight, CUSIP, ISIN, quantity and asset type, coupon and maturity for bonds, plus asset and country allocation and top-10 concentration. Look up by any share class ticker or the SEC series id."
-version: 1.2.8
+version: 1.2.9
 homepage: https://apiverve.com/marketplace/mutualfundholdings?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/mutualfundholdings-api/tree/main/dart
 
